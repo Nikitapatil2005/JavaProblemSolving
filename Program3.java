@@ -9,4 +9,4 @@ class Program3
   System.out.println("lastdigit is "+ lastdigit);
  }
 
-}     
+}       
